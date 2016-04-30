@@ -1,4 +1,4 @@
-The project is about creating a platform and an example application on the top of it.
+The project is about creating a platform and an [[example application]] on the top of it.
 
 The platform has to be able serve web application designed for mobiles.
 
