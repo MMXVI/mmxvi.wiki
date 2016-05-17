@@ -6,7 +6,7 @@ The example application is a simple lunch dishes order application for mobile ph
 In this application there are two user interfaces:
 * for the kitchen employer to add the new dishes and list the orders
 This interface will be used from a desktop computer or a larger screen touch device
-* for the hungry EPAM colleagues, who can order lunch
+* for the hungry colleagues, who can order lunch
 This interface should be designed for mobile devices with smaller screens
 
 ##Example data for a day
